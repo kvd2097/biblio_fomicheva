@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>К.Я.Фомичева. Библиотека</title>
+    <style>
+        :root {
+            --bg-gradient: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+            --card-bg: #ffffff;
+            --text-main: #1c1917;
+            --text-muted: #57534e;
+            --accent: #ea580c;
+            --icon-bg: #ffedd5;
+            --border-radius: 16px;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+        body { 
+            background: var(--bg-gradient); 
+            min-height: 100vh;
+            color: var(--text-main); 
+            line-height: 1.5; 
+            padding: 24px 15px 50px; 
+        }
+        .container { max-width: 600px; margin: 0 auto; }
+        .header { 
+            text-align: center; 
+            padding: 32px 24px; 
+            background: var(--card-bg); 
+            border-radius: var(--border-radius); 
+            box-shadow: 0 10px 25px rgba(124, 45, 18, 0.18); 
+            margin-bottom: 28px; 
+        }
+        .header-badge {
+            display: inline-block;
+            background: var(--icon-bg);
+            color: var(--accent);
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-bottom: 12px;
+        }
+        .header h1 { font-size: 26px; font-weight: 800; margin-bottom: 10px; color: #0c0a09; }
+        .header p { color: var(--text-muted); font-size: 15px; max-width: 460px; margin: 0 auto; }
+        .section-title { 
+            font-size: 13px; 
+            text-transform: uppercase; 
+            letter-spacing: 1px; 
+            color: #ffffff; 
+            font-weight: 700; 
+            margin: 26px 0 12px 8px;
+            text-shadow: 0 1px 2px rgba(0, 0, 0, 0.15);
+        }
+        .link-card { 
+            display: flex; 
+            align-items: center; 
+            background: var(--card-bg); 
+            padding: 16px; 
+            border-radius: var(--border-radius); 
+            text-decoration: none; 
+            color: var(--text-main); 
+            margin-bottom: 12px; 
+            box-shadow: 0 6px 16px rgba(124, 45, 18, 0.12); 
+            transition: transform 0.2s, box-shadow 0.2s; 
+        }
+        .link-card:hover { 
+            transform: translateY(-2px); 
+            box-shadow: 0 10px 24px rgba(124, 45, 18, 0.22); 
+        }
+        .icon { 
+            font-size: 22px; 
+            width: 46px; 
+            height: 46px; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            background: var(--icon-bg); 
+            border-radius: 12px; 
+            margin-right: 15px; 
+            flex-shrink: 0; 
+        }
+        .link-info { flex-grow: 1; }
+        .link-title { font-weight: 600; font-size: 16px; display: block; color: #1c1917; }
+        .link-desc { font-size: 13px; color: var(--text-muted); display: block; margin-top: 2px; }
+        .arrow { color: var(--accent); font-size: 18px; font-weight: bold; margin-left: 10px; }
+        .video-card {
+            background: var(--card-bg);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            margin-bottom: 12px;
+            box-shadow: 0 8px 20px rgba(124, 45, 18, 0.18);
+        }
+        .video-wrapper { 
+            position: relative; 
+            padding-bottom: 56.25%; 
+            height: 0; 
+            background: #000; 
+        }
+        .video-wrapper iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+        .video-caption {
+            padding: 14px 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .video-caption-text { font-weight: 600; font-size: 15px; color: #1c1917; }
+        .video-caption-sub { font-size: 12px; color: var(--text-muted); display: block; font-weight: 400; margin-top: 2px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <div class="header-badge">★ Память и наследие</div>
+        <h1>К.Я.Фомичева. Библиотека.</h1>
+        <p>Книги, статьи, документы, видео о Герое Советского Союза К.Я.Фомичевой.</p>
+    </div>
+
+    <div class="section-title">Видеохроника и фильмы</div>
+    
+    <div class="video-card">
+        <div class="video-wrapper">
+            <iframe id="rt-player" style="border: none;" allow="clipboard-write; autoplay" allowFullScreen></iframe>
+        </div>
+        <div class="video-caption">
+            <div>
+                <span class="video-caption-text">На Красной площади после награждения</span>
+                <span class="video-caption-sub">Кинохроника • RuTube</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="section-title">Наградные листы и документы</div>
+    
+    <a href="nagradnoy_list.pdf" target="_blank" class="link-card">
+        <div class="icon">📜</div>
+        <div class="link-info">
+            <span class="link-title">Наградной лист (Герой Советского Союза)</span>
+            <span class="link-desc">Архив «Память народа», 1945 г. • PDF (7 стр.)</span>
+        </div>
+        <div class="arrow">→</div>
+    </a>
+
+    <div class="section-title">Книги и архивные документы</div>
+
+    <a href="yunost_v_ogne.pdf" target="_blank" class="link-card">
+        <div class="icon">📕</div>
+        <div class="link-info">
+            <span class="link-title">Маркова Г.И. «Юность в огне» / Г.И. Маркова.— М.: Моск. рабочий, 1971.</span>
+            <span class="link-desc">Серия «Богатыри», 96 с. • PDF</span>
+        </div>
+        <div class="arrow">→</div>
+    </a>
+
+    <div class="section-title">Статьи и биография</div>
+
+    <a href="Otvaga.pdf" target="_blank" class="link-card">
+        <div class="icon">📰</div>
+        <div class="link-info">
+            <span class="link-title">«Отвага и умение», М. Абрамова, А. Левашов</span>
+            <span class="link-desc">Героини. Вып. 2. (Очерки о женщинах — Героях Советского Союза). М., Политиздат, 1969 • PDF (6 стр.)</span>
+        </div>
+        <div class="arrow">→</div>
+    </a>
+
+    <a href="prikaz.pdf" target="_blank" class="link-card">
+        <div class="icon">📰</div>
+        <div class="link-info">
+            <span class="link-title">«Приказ номер один: «Всем отрезать косы»</span>
+            <span class="link-desc">М. Макеева, Окружная газета СЗАО Москвы «Северо-Запад», № 18, 17.05.2021 • PDF (1 стр.)</span>
+        </div>
+        <div class="arrow">→</div>
+    </a>
+
+    <a href="krilatiy.jpg" target="_blank" class="link-card">
+        <div class="icon">📰</div>
+        <div class="link-info">
+            <span class="link-title">«Крылатый герой»</span>
+            <span class="link-desc">Г. Язовский, газета «Заветы Ильича», № 55, 8.05.1966</span>
+        </div>
+        <div class="arrow">→</div>
+    </a>
+
+    <a href="moskvichi.pdf" target="_blank" class="link-card">
+        <div class="icon">📰</div>
+        <div class="link-info">
+            <span class="link-title">«Москвичи — герои Великой Отечественной войны»</span>
+            <span class="link-desc">А.А. Белай, Московский Журнал «История Государства Российского», № 4(424), 04.2026 • PDF (4 стр.)</span>
+        </div>
+        <div class="arrow">→</div>
+    </a>
+
+    <a href="mi.pdf" target="_blank" class="link-card">
+        <div class="icon">📰</div>
+        <div class="link-info">
+            <span class="link-title">«Мы доведем машину силой воли»</span>
+            <span class="link-desc">В.Л. Кошелева, Московский Журнал «История Государства Российского», № 5(413), 05.2025 • PDF (7 стр.)</span>
+        </div>
+        <div class="arrow">→</div>
+    </a>
+
+    <a href="pervie.pdf" target="_blank" class="link-card">
+        <div class="icon">📰</div>
+        <div class="link-info">
+            <span class="link-title">«Первые взлеты легенд авиации»</span>
+            <span class="link-desc">З. Гейдельман, сетевое издание «ПроРеутов», 08.04.2020 • PDF (4 стр.)</span>
+        </div>
+        <div class="arrow">→</div>
+    </a>
+
+    <a href="komandir.jpg" target="_blank" class="link-card">
+        <div class="icon">📰</div>
+        <div class="link-info">
+            <span class="link-title">«Командир эскадрильи»</span>
+            <span class="link-desc">Г. Язовский, газета «Ленинское знамя», № 55, 7.03.1965</span>
+        </div>
+        <div class="arrow">→</div>
+    </a>
+
+    <a href="pribaltiyskiy.pdf" target="_blank" class="link-card">
+        <div class="icon">📰</div>
+        <div class="link-info">
+            <span class="link-title">«Фомичева Клавдия Яковлевна»</span>
+            <span class="link-desc">Веб-проект «Прибалтийский фронт» • PDF (2 стр.)</span>
+        </div>
+        <div class="arrow">→</div>
+    </a>
+
+    <a href="slovar_1988.png" target="_blank" class="link-card">
+        <div class="icon">📖</div>
+        <div class="link-info">
+            <span class="link-title">Герои Советского Союза: Краткий биографический словарь в двух томах. — М.: Воениздат, 1987-1988.</span>
+            <span class="link-desc">Том 2 (Любов — Ящук), с. 663</span>
+        </div>
+        <div class="arrow">→</div>
+    </a>
+</div>
+
+<script>
+    var vidId = "cb9dfdad005979674cf2722f07d60656";
+    document.getElementById("rt-player").src = "https://rutube.ru" + "/play/embed/" + vidId;
+</script>
+
+</body>
+</html>
